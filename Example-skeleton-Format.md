@@ -1,36 +1,80 @@
-(Description 2 to 5 line ) This example demonstrates how to iterate over an ArrayList and push each element into Stack.
+The object of a JTextArea class is a multi-line region that displays text. It allows the editing of multiple line text. It inherits JTextComponent class
 
-# Java Convert ArrayList to Stack Example
+# Java JTextArea Example
 ```java
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Stack;
+package net.javaguides.javaswing.examples;
 
-/**
- * Class demonstrates the usage of Stack class methods with examples
- * 
- * @author sourcecodeexamples.net
- *
- */
-public class ListToStackExample {
+import javax.swing.*;
 
-    public static void main(String[] args) {
-        convertListToStack();
-    }
+import java.awt.Font;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 
-    private static void convertListToStack() {
-        Stack < String > stack = new Stack < > ();
-        List < String > list = new ArrayList < > ();
-        list.add("Java");
-        list.add("JEE");
-        list.add("C");
-        list.add("C++");
-        list.add("Spring");
-        list.add("Hibernate");
-        System.out.println("Non-Empty stack addAll Operation : " + stack.addAll(list));
-        System.out.println("Non-Empty stack : " + stack);
-    }
+class Text extends JFrame{
+	
+	JLabel l1,l2;
+	JButton b1;
+	JTextArea Area;
+	
+	void textArea(){
+
+		l1=new JLabel();
+		l2=new JLabel();
+		
+		b1=new JButton("Count Words");
+		
+		Area=new JTextArea();
+		Area.setFont(new Font("Tahoma", Font.PLAIN, 32));
+		Area.setRows(4);
+		Area.setColumns(4);
+		
+		
+		add(l1);
+		add(l2);
+		add(b1);
+		add(Area);
+		
+		l1.setBounds(10,25,100,30);
+		l2.setBounds(70,25,100,30);
+		Area.setBounds(20,75,250,200);
+		b1.setBounds(100,300,120,30);
+		
+		b1.addActionListener(new ActionListener()
+		{
+			public void actionPerformed(ActionEvent e)
+			{
+				String str=Area.getText();
+				String words[]=str.split("\\s+");
+				l1.setText("Words:- "+words.length);
+				l2.setText("Character:- "+str.length());
+			}
+		});
+	}
+	
+}
+public class TextArea extends Text {
+	 
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+	public static void main(String args[])
+	{
+		
+		Text jf=new Text();
+		jf.textArea();
+		jf.setLayout(null);
+		jf.setSize(450, 450);
+		jf.setVisible(true);
+		jf.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		
+	}
+	
 }
 ```
-# Reference
-https://www.javaguides.net/2019/06/java-stack-push-method-example.html
+# Output
+
+adding screenshot here
+
+
