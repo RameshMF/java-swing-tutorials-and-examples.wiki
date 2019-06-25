@@ -1,6 +1,11 @@
-The object of a JTextArea class is a multi-line region that displays text. It allows the editing of multiple line text. It inherits JTextComponent class
+The object of a JTextArea class is a multi-line region that displays text. It allows the editing of multiple line text. It inherits a JTextComponent class.
+
+
 
 # Java JTextArea Example
+
+Add two line here what does this example does.
+
 ```java
 package net.javaguides.javaswing.examples;
 
