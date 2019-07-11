@@ -1,5 +1,7 @@
 This Java example joins numbers with the StringJoiner class.
 
+StringJoiner is used to construct a sequence of characters separated by a delimiter and optionally starting with a supplied prefix and ending with a supplied suffix.
+
 # Joining Strings using StringJoiner Example
 The example concatenates ten numbers and prints the final string to the console.
 
