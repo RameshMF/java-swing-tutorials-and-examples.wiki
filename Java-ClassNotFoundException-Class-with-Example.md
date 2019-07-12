@@ -36,3 +36,4 @@ java.lang.ClassNotFoundException: com.javaguides.corejava.Demo
 	at java.lang.Class.forName(Class.java:264)
 	at com.javaguides.corejava.ClassNotFoundExceptionExample.main(ClassNotFoundExceptionExample.java:9)
 ```
+Note that com.javaguides.corejava.Demo doesn’t exist, so When we execute above program, we get following exception stack trace.
