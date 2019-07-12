@@ -31,4 +31,8 @@ public class InterruptedExceptionExample {
 ```
 Output:
 ```
-
+InterruptedException caught!
+java.lang.InterruptedException: sleep interrupted
+	at java.lang.Thread.sleep(Native Method)
+	at com.javaguides.corejava.ChildThread.run(InterruptedExceptionExample.java:7)
+```
