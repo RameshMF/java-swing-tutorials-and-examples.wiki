@@ -3,6 +3,8 @@ This Java example demonstrates the usage of java.lang.ArrayIndexOutOfBoundsExcep
 java.lang.ArrayIndexOutOfBoundsException has thrown to indicate that an array has been accessed with an illegal index. The index is either negative or greater than or equal to the size of the array.
 
 # Java ArrayIndexOutOfBoundsException Example
+In this example, if an array is having only 3 elements and we are trying to display -1 or 4th element then it would throw this exception.
+
 ```java
 package com.javaguides.corejava;
 
