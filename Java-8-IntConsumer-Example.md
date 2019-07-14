@@ -1,5 +1,6 @@
 In this example, we create the IntConsumer interface and iterate over them with forEach().
 
+# Java 8 IntConsumer Example
 ```java
 import java.util.Arrays;
 import java.util.function.IntConsumer;
