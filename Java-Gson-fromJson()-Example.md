@@ -15,6 +15,7 @@ This is a Maven dependency for Gson:
 
 # Java Gson fromJson() Example
 The example uses fromJson() method to read JSON into a Java object.
+```java
 import com.google.gson.Gson;
 
 class User {
