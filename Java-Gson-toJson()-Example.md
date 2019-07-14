@@ -15,8 +15,9 @@ This is a Maven dependency for Gson:
 The toJson() method serializes the specified object into its equivalent JSON representation.
 
 # Java Gson toJson() Example
-In the example, we serialize a map into JSON with toJSon() method.
 
+In the example, we serialize a map into JSON with toJSon() method.
+```java
 import com.google.gson.Gson;
 import java.util.HashMap;
 import java.util.Map;
