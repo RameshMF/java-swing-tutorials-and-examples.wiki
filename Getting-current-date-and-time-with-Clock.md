@@ -18,7 +18,10 @@ public class JavaCurrentDateTimeClock {
     }
 }
 ```
-
+Output:
+```
+2019-07-14T06:11:01.116Z
+```
 The Clock.systemDefaultZone() method obtains a clock that returns the current instant using the best available system clock, converting to date and time using the default time-zone.
 ```java
 Clock clock = Clock.systemDefaultZone();
